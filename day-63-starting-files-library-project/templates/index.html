@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Library</title>
+  </head>
+  <body>
+    <h1>My Library</h1>
+    {% if len==0 :%}
+    <h3>Library is Empty</h3>
+    {% endif %}
+    <ul>
+      {% for dict in all_books%}
+      <li><h3>{{ dict["book name"]}}   {{ dict["author name"]}}   {{ dict["rating"]}}/10</h3></li>
+
+      {% endfor %}
+    </ul>
+    <a href="{{ url_for('add') }}">Add New Book</a>
+  </body>
+</html>
